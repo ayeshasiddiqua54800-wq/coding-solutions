@@ -5,7 +5,6 @@ public:
         int m = mat.size();
         int n = mat[0].size();
 
-        // Check if reshaping is possible
         if (m * n != r * c) {
             return mat;
         }
