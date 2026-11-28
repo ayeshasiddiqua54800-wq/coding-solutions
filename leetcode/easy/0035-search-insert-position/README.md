@@ -49,8 +49,8 @@ Output: 4
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 13.5 MB (beats 75.30%)  
-**Submitted:** 2026-11-27T16:26:30.824Z  
+**Memory:** 13.6 MB (beats 74.85%)  
+**Submitted:** 2026-11-28T17:12:56.692Z  
 
 ```cpp
 
@@ -77,7 +77,6 @@ public:
         return low;
     }
 };
-
 
 ```
 
