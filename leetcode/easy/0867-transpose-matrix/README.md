@@ -41,22 +41,22 @@ Output: [[1,4],[2,5],[3,6]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15 MB (beats 52.51%)  
-**Submitted:** 2026-11-27T16:23:43.278Z  
+**Runtime:** 1 ms (beats 15.16%)  
+**Memory:** 14.9 MB (beats 77.89%)  
+**Submitted:** 2026-11-28T17:05:29.253Z  
 
 ```cpp
 
 class Solution {
 public:
     vector<vector<int>> transpose(vector<vector<int>>& matrix) {
-        int m = matrix.size();
-        int n = matrix[0].size();
+        int rows = matrix.size();
+        int cols = matrix[0].size();
 
-        vector<vector<int>> result(n, vector<int>(m));
+        vector<vector<int>> result(cols, vector<int>(rows));
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
                 result[j][i] = matrix[i][j];
             }
         }
