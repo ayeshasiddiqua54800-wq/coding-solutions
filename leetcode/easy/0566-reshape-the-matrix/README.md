@@ -45,9 +45,9 @@ Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15 MB (beats 55.05%)  
-**Submitted:** 2026-11-27T16:25:12.249Z  
+**Runtime:** 1 ms (beats 50.33%)  
+**Memory:** 14.9 MB (beats 82.28%)  
+**Submitted:** 2026-11-28T17:08:43.030Z  
 
 ```cpp
 
@@ -57,7 +57,6 @@ public:
         int m = mat.size();
         int n = mat[0].size();
 
-        // Check if reshaping is possible
         if (m * n != r * c) {
             return mat;
         }
